@@ -1,6 +1,6 @@
-# 📚 AI Literature Survey Skill（AI 辅助系统性文献调研领航技能）
+# 📚 AI Literature Survey Skill（半自动AI 辅助系统性文献调研领航技能）
 
-> 用**“正规数据库保查全 + AI 搞提效”**替代“许愿式零散要论文”——一套覆盖率透明、零幻觉、低记忆负担的五阶段文献调研 Agent Skill。
+> 用“正规数据库保查全 + AI 搞提效”替代“许愿式零散要论文”——一套覆盖率透明、零幻觉、低记忆负担的五阶段文献调研 Agent Skill。
 
 [![Agent Skills Standard](https://img.shields.io/badge/Standard-Agent%20Skills%20(SKILL.md)-blue)](./skills/ai-literature-survey/SKILL.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
@@ -11,17 +11,19 @@
 ## ✨ 为什么做这个 Skill？
 
 很多同学/研究者用 AI 查文献时常踩 3 个坑：
-1. **幻觉编论文**：直接让 AI “推荐 10 篇顶刊论文”，结果作者、年份、DOI 一半是拼凑的；
+1. **幻觉编论文**：直接让 AI “推荐 10 篇顶刊论文”，结果作者、年份、DOI 一半是拼凑的，而且Ai很喜欢找arXiv上未发表的论文（因为是免费的），参考性一般；
 2. **漏检盲区大**：全靠关键词瞎撞，写完 Related Work 才发现漏了该领域最核心的一派方法；
-3. **流程记不住**：不知道布尔检索式怎么写、导出什么字段、几十篇摘要怎么筛、十几篇 PDF 怎么横向对比。
+3. **流程记不住**：不知道布尔检索式怎么写、导出什么字段、几十篇摘要怎么筛、十几篇 PDF 怎么横向对比；
+4. **Ai不一定真正了解了你想调研的问题**：由于提示词的质量差距，如果直接许愿式输入问题，AI未必真正了解你的真实问题需求，需要多轮交流让Ai真正理解问题；
+5. **许愿式文献调研不能提升自我能力**：Ai许愿式调研固然很迅速，但并不代表我们真正掌握了文献索引这项技能；通过这项半自动的skill，希望大家在找到对自己真正有帮助的文献同时，也掌握整个文献调研过程。
 
-**`ai-literature-survey`** 把成熟的科研文献综述方法封装成一个**教练式单步领航 Skill**：
+**`ai-literature-survey`** 把成熟的科研文献综述方法封装成一个**半自动的教练式单步领航 Skill**：
 - 🗣️ **先聊透再动手**：用 2～3 轮通俗对话把模糊想法翻译成《调研需求确认单》；
 - 🧭 **单步领航不刷屏**：每轮只推进一步，按钮级指引，不用背流程；
 - 🔍 **数据库保查全**：同时支持校内库（WoS / Scopus / ScienceDirect / CNKI）与**免校园网免费库（OpenAlex / Lens.org）**；
 - 🗂️ **自动建档 + Zotero 抓取**：本地 Agent 模式下可自动创建标准文件夹，并安全只读抓取本机 Zotero 分类里的新增 PDF（不锁库、支持 Win/macOS/Linux）；
 - 🛡️ **零幻觉铁律**：所有初筛和精读严格基于用户导出的真实元数据与原文 PDF，任何额外线索均强制标注核实提醒；
-- 🌐 **全平台自适应**：本地 Agent（Antigravity / Codex / WorkBuddy / Claude Code / Cursor / Gemini CLI）火力全开，云端对话平台（豆包等）自动优雅降级为附件交互模式。
+- 🌐 **全平台自适应**：本地 Agent（Antigravity / Codex / WorkBuddy / Claude Code / Cursor / Gemini CLI）全部支持，云端对话平台（豆包等）降级为附件交互模式。
 
 ---
 
